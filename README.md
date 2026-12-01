@@ -1,4 +1,10 @@
-## Hi there 👋
+## Hi, I'm İrem 👋
+
+Bioengineering student at Ege University, interested in
+tissue engineering, gene therapy and bioprocess engineering.
+
+### 📫 Contact
+[LinkedIn] linkedin.com/in/irem-nur-oksuz 
 
 <!--
 **iremnuroksuz/iremnuroksuz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
